@@ -35,6 +35,11 @@
         <field>Customer_Request__c.Target_Completion_Date__c</field>
         <readable>true</readable>
     </fieldPermissions>
+    <fieldPermissions>
+        <editable>true</editable>
+        <field>Customer_Request__c.Teammate_Trial__c</field>
+        <readable>true</readable>
+    </fieldPermissions>
     <hasActivationRequired>false</hasActivationRequired>
     <label>Customer Request Access</label>
     <objectPermissions>
