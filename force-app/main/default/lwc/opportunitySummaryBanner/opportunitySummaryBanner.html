@@ -1,0 +1,48 @@
+<template>
+    <template lwc:if={hasData}>
+        <div class={bannerClass} role="status">
+            <div class="slds-grid slds-wrap slds-grid_vertical-align-center">
+                <div class="slds-col slds-size_1-of-1 slds-medium-size_1-of-4">
+                    <p class="slds-text-title">Opportunity</p>
+                    <p class="slds-text-heading_small">{name}</p>
+                </div>
+                <template lwc:if={stage}>
+                    <div class="slds-col slds-size_1-of-2 slds-medium-size_1-of-8">
+                        <p class="slds-text-title">Stage</p>
+                        <p>{stage}</p>
+                    </div>
+                </template>
+                <template lwc:if={hasAmount}>
+                    <div class="slds-col slds-size_1-of-2 slds-medium-size_1-of-8">
+                        <p class="slds-text-title">Amount</p>
+                        <p><lightning-formatted-number value={amount} format-style="currency"></lightning-formatted-number></p>
+                    </div>
+                </template>
+                <template lwc:if={closeDate}>
+                    <div class="slds-col slds-size_1-of-2 slds-medium-size_1-of-8">
+                        <p class="slds-text-title">Close Date</p>
+                        <p><lightning-formatted-date-time value={closeDate} year="numeric" month="short" day="2-digit" time-zone="UTC"></lightning-formatted-date-time></p>
+                    </div>
+                </template>
+                <template lwc:if={hasProbability}>
+                    <div class="slds-col slds-size_1-of-2 slds-medium-size_1-of-8">
+                        <p class="slds-text-title">Probability</p>
+                        <p>{probability}%</p>
+                    </div>
+                </template>
+                <template lwc:if={owner}>
+                    <div class="slds-col slds-size_1-of-2 slds-medium-size_1-of-8">
+                        <p class="slds-text-title">Owner</p>
+                        <p>{owner}</p>
+                    </div>
+                </template>
+                <template lwc:if={dueLabel}>
+                    <div class="slds-col slds-size_1-of-2 slds-medium-size_1-of-8">
+                        <p class="slds-text-title">Timeline</p>
+                        <p class="slds-text-heading_small">{dueLabel}</p>
+                    </div>
+                </template>
+            </div>
+        </div>
+    </template>
+</template>
