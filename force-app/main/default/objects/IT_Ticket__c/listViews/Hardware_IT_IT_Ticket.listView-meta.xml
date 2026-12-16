@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ListView xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Hardware_IT_IT_Ticket</fullName>
+    <filterScope>Queue</filterScope>
+    <label>Hardware IT</label>
+    <queue>Hardware_IT</queue>
+    <sharedTo>
+        <allInternalUsers></allInternalUsers>
+    </sharedTo>
+</ListView>
