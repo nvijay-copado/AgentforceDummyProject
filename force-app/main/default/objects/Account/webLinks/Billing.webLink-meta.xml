@@ -16,5 +16,5 @@
     <protected>false</protected>
     <showsLocation>true</showsLocation>
     <showsStatus>true</showsStatus>
-    <url>http://www.genwatt.com/genwatt/accounts.htm?actname={!Account.Name}</url>
+    <url>https://www.genwatt.com/genwatt/billing.htm?actname={!URLENCODE(Account.Name)}</url>
 </WebLink>
